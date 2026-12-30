@@ -1,0 +1,502 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #193e3b;
+  background: #f8f4e8;
+  font: 17px/1.45 "Segoe UI",sans-serif;
+}
+main {
+  width: min(1080px,92%);
+  margin: 24px auto;
+}
+a,button {
+  color: inherit;
+}
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+button:hover {
+  text-decoration: underline;
+}
+button:focus-visible {
+  outline: 3px solid #d47900;
+  outline-offset: 3px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  font: 13px Consolas,monospace;
+  letter-spacing: .07em;
+  padding-bottom: 15px;
+  border-bottom: 1px solid;
+}
+h1 {
+  font: normal clamp(38px,5.2vw,80px)/1.04 Georgia;
+  letter-spacing: -.05em;
+}
+small {
+  display: block;
+  font: 15px/1.4 "Segoe UI",sans-serif;
+}
+nav button {
+  padding: 10px 14px;
+}
+nav [aria-pressed=true] {
+  background: #143c3f;
+  color: white;
+}
+dialog {
+  width: min(960px,96%);
+  border: none;
+  padding: 26px;
+  color: #153337;
+  max-height: 92vh;
+}
+dialog::backdrop {
+  background: #08191ec9;
+}
+.close {
+  float: right;
+}
+.paperhead button,.axis button {
+  padding: 6px 10px;
+  border-bottom: 1px solid;
+}
+dialog [aria-pressed=true] {
+  background: #163b3f;
+  color: white;
+}
+.detail {
+  display: grid;
+  grid-template-columns: 42% 54%;
+  gap: 4%;
+  font-size: 16px;
+}
+.detail b {
+  display: block;
+}
+figure {
+  margin: 20px 0;
+  padding: 16px;
+  background: #f3f1e8;
+}
+.plot {
+  display: flex;
+  justify-content: space-around;
+  align-items: end;
+  margin: 45px 0 10px;
+  text-align: center;
+}
+.plot b {
+  width: 32px;
+  background: #13605d;
+  line-height: 0;
+}
+.plot b span {
+  position: relative;
+  top: -13px;
+}
+.pair {
+  padding: 10px 0;
+}
+dialog a {
+  font-size: 14px;
+  color: #00655a;
+}
+@media(max-width:800px) {
+  header {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  nav button {
+    flex: 1;
+  }
+  .detail {
+    display: block;
+  }
+  dialog {
+    padding: 14px;
+  }
+}
+main {
+  text-align: center;
+}
+header {
+  align-items: center;
+  text-align: left;
+}
+h1 {
+  margin: 28px 0 21px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+nav button {
+  font-weight: 600;
+  font-size: 16px;
+  border-bottom: 1px solid #95a29a;
+}
+#view h2 {
+  font: italic 24px Georgia;
+  margin: 26px 0 18px;
+}
+.habitats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.byline {
+  font: 14px Consolas,monospace;
+}
+article svg {
+  width: min(230px,91%);
+  height: 160px;
+  fill: none;
+  stroke: #254942;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.claim {
+  max-width: 100%;
+  padding: 0 10px;
+  font: 18px/1.45 Georgia;
+}
+article b {
+  display: block;
+  font: 600 16px 'Segoe UI';
+  margin: 0 0 7px;
+}
+article button {
+  color: #99391e;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  font-style: italic;
+  display: inline;
+}
+article button:hover {
+  background: #f5ddc8;
+}
+.river {
+  position: relative;
+  height: 84px;
+  margin: 17px 0 8px;
+}
+.river svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #266a65;
+  stroke-width: 2;
+}
+.river path {
+  vector-effect: non-scaling-stroke;
+}
+.ends {
+  position: relative;
+  height: 98px;
+}
+.ends>div {
+  position: absolute;
+  left: var(--at);
+  width: 32%;
+  transform: translateX(-50%);
+  font: 29px Georgia;
+}
+.ends>div:before {
+  content: '';
+  display: block;
+  margin: -11px auto 9px;
+  width: 8px;
+  height: 8px;
+  background: #266a65;
+  border-radius: 50%;
+}
+.ends small {
+  margin: 5px auto;
+  max-width: 290px;
+}
+.locator {
+  border-left: 3px solid #aa4225;
+  padding-left: 12px;
+}
+dialog form {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.close {
+  background: #153f42;
+  color: white;
+  padding: 6px 12px;
+}
+@media(max-width:800px) {
+  nav {
+    gap: 2px;
+  }
+  nav button {
+    font-size: 14px;
+    padding: 9px 3px;
+  }
+  h1 {
+    font-size: 38px;
+  }
+  #view h2 {
+    font-size: 21px;
+  }
+  .atlas {
+    display: grid;
+    grid-template-columns: 48% 13% 39%;
+    height: 636px;
+  }
+  .habitats {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3,1fr);
+  }
+  article {
+    justify-content: center;
+  }
+  .byline {
+    font-size: 12px;
+  }
+  .claim {
+    font-size: 15px;
+    line-height: 1.28;
+    padding: 0 3px;
+  }
+  article b {
+    font-size: 13px;
+    margin: 2px;
+  }
+  .river {
+    height: 100%;
+    margin: 0;
+    container-type: size;
+  }
+  .river svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100cqh;
+    height: 100cqw;
+    transform: translate(-50%,-50%) rotate(90deg) scaleY(-1);
+  }
+  .ends {
+    height: 100%;
+    text-align: left;
+  }
+  .ends>div {
+    top: var(--at);
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    font-size: clamp(17px,4.6vw,23px);
+    padding-left: 9px;
+  }
+  .ends>div:before {
+    position: absolute;
+    left: -4px;
+    top: 50%;
+    margin: -4px 0;
+  }
+  .ends small {
+    font-size: 13px;
+    margin: 4px 0;
+  }
+}
+article button {
+  max-width: 100%;
+}
+@media(max-width:450px) {
+  header {
+    font-size: 10px;
+    gap: 12px;
+  }
+  .atlas {
+    height: 660px;
+  }
+}
+.algae {
+  stroke: #a8b8a0;
+  stroke-width: 1.8;
+}
+.residents,.dose {
+  stroke: #778a7f;
+}
+[data-mode="diversity"] .residents,[data-mode="experiments"] .dose {
+  stroke: #aa4225;
+  stroke-width: 3;
+}
+.fish,.nativePlants,.pairing {
+  stroke: #778a7f;
+}
+.pairing {
+  opacity: 0;
+}
+[data-mode="diversity"] .fish,[data-mode="experiments"] .fish,[data-mode="diversity"] .nativePlants,[data-mode="experiments"] .pairing {
+  stroke: #aa4225;
+  stroke-width: 3;
+  opacity: 1;
+}
+article svg g, .pairing {
+  transition: stroke .38s,stroke-width .38s,opacity .38s;
+}
+.river path {
+  transition: d .48s ease-in-out;
+}
+.claim {
+  min-height: 84px;
+}
+#lennon b, #fernandes b {
+  font-style: italic;
+}
+@media(min-width:801px) and (max-width:1000px) {
+  .claim {
+    min-height: 110px;
+  }
+}
+@media(max-width:800px) {
+  .claim {
+    min-height: 80px;
+  }
+  article svg {
+    height: 88px;
+  }
+  #view h2 {
+    min-height: 50px;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .river path,article svg g,.pairing {
+    transition: none;
+  }
+}
+article span {
+  display: block;
+}
+@media(max-width:365px) {
+  .atlas {
+    height: 700px;
+  }
+}
+.subject {
+  stroke: #778a7f;
+}
+[data-mode="outcomes"] .subject {
+  stroke: #aa4225;
+  stroke-width: 3;
+}
+dialog h2 {
+  margin: 0 96px 14px 0;
+  font: 28px Georgia;
+}
+dialog h2 small {
+  margin-top: 5px;
+}
+.paperhead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: white;
+  padding: 12px 0 10px;
+}
+dialog {
+  padding-block: 0 24px;
+  scroll-padding-top: 145px;
+}
+dialog .close {
+  margin: 12px 4px 0 0;
+}
+dialog h2 {
+  font-size: clamp(20px,4vw,27px);
+  overflow-wrap: anywhere;
+}
+@media(max-height:500px) {
+  .paperhead {
+    position: static;
+  }
+  dialog form {
+    position: static;
+  }
+  dialog {
+    scroll-padding-top: 0;
+  }
+}
+dialog .detail p {
+  scroll-margin: 45px;
+}
+dialog .paperhead button,.axis button {
+  font-size: 15px;
+}
+details {
+  border-top: 1px solid #aeb8ac;
+  padding: 12px 0;
+  text-align: left;
+  margin: 0 auto;
+}
+summary {
+  cursor: pointer;
+  font: 19px Georgia;
+}
+details p {
+  max-width: 760px;
+}
+@media(max-width:400px) {
+  .axis button,.paperhead button {
+    font-size: 14px;
+    padding: 6px;
+  }
+  .plot b {
+    width: 26px;
+  }
+  figure {
+    padding: 10px;
+  }
+}
+#comparison {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 5px 0 16px;
+}
+#comparison h3 {
+  margin: 18px 0 4px;
+  font: 22px Georgia;
+}
+#comparison p {
+  margin: 6px 0 12px;
+}
+@media(min-width:801px) and (max-height:850px) {
+  main {
+    margin: 12px auto;
+  }
+  h1 {
+    font-size: clamp(42px,7vh,58px);
+    margin: 16px 0;
+  }
+  #view h2 {
+    margin: 16px 0 10px;
+  }
+  article svg {
+    height: clamp(100px,17vh,145px);
+  }
+  .river {
+    height: clamp(42px,7vh,66px);
+    margin-top: 8px;
+  }
+  .ends {
+    height: 88px;
+  }
+}

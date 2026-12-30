@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can diversity resist invasion? | Freshwater ecology</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="evidence.js"></script>
+  <script defer src="habitats.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      FRESHWATER ECOLOGY &nbsp; / &nbsp; BIOTIC RESISTANCE
+      <a href="https://v2020.hi-knowledge.org/invasion-biology/" target="_blank" rel="noopener">Hi Knowledge ↗</a>
+    </header>
+    <h1>Can diversity resist invasion?</h1>
+    <nav aria-label="Comparison">
+      <button data-mode="outcomes">Compare outcomes</button>
+      <button data-mode="diversity">Rebuild studies</button>
+      <button data-mode="experiments">Isolate experiments</button>
+    </nav>
+    <div id="view">
+      <h2 id="question" aria-live="polite"></h2>
+      <section class="atlas" aria-labelledby="question">
+        <div class="habitats"></div>
+        <div class="river">
+          <svg viewBox="0 0 600 100" preserveAspectRatio="none" aria-hidden="true">
+            <path/><path/><path/>
+          </svg>
+        </div>
+        <div class="ends"></div>
+      </section>
+    </div>
+    <details>
+      <summary>Why can these findings coexist?</summary>
+      <div id="comparison">
+        <p>Resident communities can limit invasion through biotic resistance. One prediction is that more diverse communities resist invasion more strongly.</p>
+        <h3>Measuring diversity</h3>
+        <p>Gu varied the number of native fish species. Lennon calculated Shannon diversity using each taxon’s share of biomass. Two communities with the same species count can have very different Shannon diversity if one species dominates.</p>
+        <h3>Defining invasion success</h3>
+        <p>Gu asked how much an established invader grows. Lennon asked whether an introduced invader remains present. Slower growth can coexist with continued presence.</p>
+        <h3>Identifying causal direction</h3>
+        <p>Gu varied richness. Lennon varied nutrient supply, which could affect both the resident community and the invader. Fernandes grouped patches by grass dominance. Low native richness could have preceded invasion or followed it.</p>
+      </div>
+    </details>
+  </main>
+  <dialog aria-labelledby="study-name">
+    <form method="dialog"><button class="close" autofocus>Close ×</button></form>
+    <section id="paper"></section>
+  </dialog>
+</body>
+</html>

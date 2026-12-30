@@ -1,6 +1,6 @@
 # Can diversity resist invasion?
 
-**GitHub Pages** — Pending publication.
+**[Open the interactive visualization on GitHub Pages](https://usermengzeli.github.io/freshwater-biotic-resistance/)**
 
 Biotic resistance is the ability of resident communities to limit invasion. Does greater native diversity strengthen that resistance? These three freshwater studies examine growth, presence and dominance. Each captures a different aspect of invasion.
 
